@@ -31,7 +31,7 @@
     },
     {
       "bot": "user-triggered-fetchers",
-      "source_creation_time": "2026-11-26T15:45:56.000000",
+      "source_creation_time": "2026-11-30T15:45:55.000000",
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
       "user_agents": [
         "Google-NotebookLM",
@@ -41,7 +41,7 @@
     },
     {
       "bot": "user-triggered-fetchers-google",
-      "source_creation_time": "2026-11-27T15:45:55.000000",
+      "source_creation_time": "2026-11-30T15:45:50.000000",
       "url": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json",
       "user_agents": [
         "Google-NotebookLM",
