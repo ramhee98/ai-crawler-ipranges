@@ -1,8 +1,8 @@
 {
   "counts": {
-    "ipv4_addresses": 121940,
-    "ipv4_prefixes": 2115,
-    "ipv4_prefixes_merged": 1133,
+    "ipv4_addresses": 121972,
+    "ipv4_prefixes": 2116,
+    "ipv4_prefixes_merged": 1134,
     "ipv6_prefixes": 1082,
     "ipv6_prefixes_merged": 218
   },
@@ -10,9 +10,9 @@
   "stale_sources": [],
   "vendors": {
     "anthropic": {
-      "ipv4_addresses": 1037,
-      "ipv4_prefixes": 14,
-      "ipv4_prefixes_merged": 14,
+      "ipv4_addresses": 1069,
+      "ipv4_prefixes": 15,
+      "ipv4_prefixes_merged": 15,
       "ipv6_prefixes": 0,
       "ipv6_prefixes_merged": 0
     },
