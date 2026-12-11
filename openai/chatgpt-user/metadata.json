@@ -1,15 +1,15 @@
 {
   "bot": "chatgpt-user",
   "counts": {
-    "ipv4_addresses": 71376,
-    "ipv4_prefixes": 366,
-    "ipv4_prefixes_merged": 339,
+    "ipv4_addresses": 71344,
+    "ipv4_prefixes": 364,
+    "ipv4_prefixes_merged": 338,
     "ipv6_prefixes": 0,
     "ipv6_prefixes_merged": 0
   },
   "generated_by": "ai-crawler-ipranges",
   "note": "Fetches a page because a user or an action asked for it.",
-  "source_creation_time": "2026-12-04T02:04:53.736286",
+  "source_creation_time": "2026-12-11T00:04:35.257489",
   "source_url": "https://openai.com/chatgpt-user.json",
   "user_agents": [
     "ChatGPT-User",

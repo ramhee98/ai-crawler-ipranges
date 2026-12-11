@@ -1,8 +1,8 @@
 {
   "counts": {
-    "ipv4_addresses": 121972,
-    "ipv4_prefixes": 2116,
-    "ipv4_prefixes_merged": 1134,
+    "ipv4_addresses": 121940,
+    "ipv4_prefixes": 2114,
+    "ipv4_prefixes_merged": 1133,
     "ipv6_prefixes": 1082,
     "ipv6_prefixes_merged": 218
   },
@@ -59,9 +59,9 @@
       "ipv6_prefixes_merged": 0
     },
     "openai": {
-      "ipv4_addresses": 75872,
-      "ipv4_prefixes": 417,
-      "ipv4_prefixes_merged": 381,
+      "ipv4_addresses": 75840,
+      "ipv4_prefixes": 415,
+      "ipv4_prefixes_merged": 380,
       "ipv6_prefixes": 0,
       "ipv6_prefixes_merged": 0
     },
