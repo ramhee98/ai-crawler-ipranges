@@ -1,9 +1,9 @@
 {
   "counts": {
-    "ipv4_addresses": 121940,
-    "ipv4_prefixes": 2114,
-    "ipv4_prefixes_merged": 1133,
-    "ipv6_prefixes": 1082,
+    "ipv4_addresses": 122004,
+    "ipv4_prefixes": 2116,
+    "ipv4_prefixes_merged": 1134,
+    "ipv6_prefixes": 1084,
     "ipv6_prefixes_merged": 218
   },
   "generated_by": "ai-crawler-ipranges",
@@ -38,10 +38,10 @@
       "ipv6_prefixes_merged": 0
     },
     "google": {
-      "ipv4_addresses": 34976,
-      "ipv4_prefixes": 1104,
-      "ipv4_prefixes_merged": 193,
-      "ipv6_prefixes": 1081,
+      "ipv4_addresses": 35040,
+      "ipv4_prefixes": 1106,
+      "ipv4_prefixes_merged": 194,
+      "ipv6_prefixes": 1083,
       "ipv6_prefixes_merged": 217
     },
     "microsoft": {
