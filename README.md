@@ -49,7 +49,7 @@ when you are loading prefixes into a firewall or an nginx map and want the small
 | [OpenAI](https://platform.openai.com/docs/bots) | `GPTBot` | [openai.com/gptbot.json](https://openai.com/gptbot.json) | 2026-09-22 | 18 | 0 |
 | [OpenAI](https://platform.openai.com/docs/bots) | `OAI-SearchBot` | [openai.com/searchbot.json](https://openai.com/searchbot.json) | 2026-01-02 | 39 | 0 |
 | [OpenAI](https://platform.openai.com/docs/bots) | `ChatGPT-User`, `ChatGPT-User/2.0` | [openai.com/chatgpt-user.json](https://openai.com/chatgpt-user.json) | 2026-12-11 | 364 | 0 |
-| [Anthropic](https://support.claude.com/en/articles/8896518) | `ClaudeBot`, `Claude-User`, `Claude-SearchBot` | [claude.com/crawling/bots.json](https://claude.com/crawling/bots.json) | 2026-12-08 | 15 | 0 |
+| [Anthropic](https://support.claude.com/en/articles/8896518) | `ClaudeBot`, `Claude-User`, `Claude-SearchBot` | [claude.com/crawling/bots.json](https://claude.com/crawling/bots.json) | 2026-12-19 | 15 | 0 |
 | [Perplexity](https://docs.perplexity.ai/guides/bots) | `PerplexityBot` | [www.perplexity.ai/perplexitybot.json](https://www.perplexity.ai/perplexitybot.json) | 2026-11-18 | 21 | 0 |
 | [Perplexity](https://docs.perplexity.ai/guides/bots) | `Perplexity-User` | [www.perplexity.ai/perplexity-user.json](https://www.perplexity.ai/perplexity-user.json) | 2026-10-28 | 10 | 0 |
 | [Google](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot) | `Googlebot`, `Google-Extended` | [developers.google.com/static/crawling/ipranges/common-crawlers.json](https://developers.google.com/static/crawling/ipranges/common-crawlers.json) | 2026-12-18 | 170 | 147 |
